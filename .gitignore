@@ -14,7 +14,7 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
+/lib/
 lib64/
 parts/
 sdist/
@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Java compiled files
+*.class
+
+# Java build outputs
+/bin/
+/out/
+/target/
+
+# ONE simulator generated reports and temporary outputs
+*.log
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+.venv/
+venv/
